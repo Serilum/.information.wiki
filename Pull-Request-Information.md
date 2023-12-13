@@ -3,4 +3,4 @@
 (page is a work in progress)
 
 ### IntelliJ Exclude Import Settings
-![](https://github.com/ricksouth/serilum-mc-mods/raw/master/description/Wiki/pull_request_information/intellij-exclude-settings.png)
+![](https://github.com/Serilum/.cdn/raw/main/description/wiki/pull_request_information/intellij-exclude-settings.png)
