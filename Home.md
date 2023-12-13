@@ -3,6 +3,9 @@ Welcome to the wiki for Serilum's mods on CurseForge! Here you'll find some usef
 **Frequently Asked Questions:**\
 [FAQ](https://github.com/ricksouth/serilum-mc-mods/wiki/FAQ)
 
+**Pull Request Information:**\
+[PR Info](https://github.com/Serilum/.information/wiki/Pull-Request-Information)
+
 **How to configure (most) **Forge** Minecraft mods:**\
 [How To Configure Mods (Forge)](https://github.com/ricksouth/serilum-mc-mods/wiki/How-To-Configure-mods)
 
