@@ -1,4 +1,4 @@
-[![BisectHostingBanner](https://github.com/Serilum/.cdn/raw/main/description/bisecthosting/bisecthosting_banner0.png)](https://bisecthosting.com/serilum)
+[![BisectHostingBanner](https://github.com/Serilum/.cdn/raw/main/description/bisecthosting/bisecthosting_banner0.png)](https://ntms.link/getaserver)
 
 **Head over to https://bisecthosting.com/serilum and use promo code SERILUM for 25% off your first purchase.**\
 _If you're already familiar with the steps, feel free to click [here](https://bisecthosting.com/serilum) to order a server and skip them._
